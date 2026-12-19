@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pulimood.in/sitemap.xml
