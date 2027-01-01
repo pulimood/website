@@ -16,7 +16,6 @@ assets/img/pulimoodu-map.jpg             Area layout map (review pending — see
 data/site.js                             Name, reg. no., menu, address, phone, WhatsApp, email, hours
 data/content.js                          Facts, strengths, nearby landmarks, map, listings, articles, notices, FAQ
 CNAME, .nojekyll, robots.txt, sitemap.xml
-CLAUDE.md                                Rules, sources, TO CONFIRM items, security review notes
 ```
 
 ## Common edits
@@ -33,16 +32,7 @@ CLAUDE.md                                Rules, sources, TO CONFIRM items, secur
 | Change colours | Token blocks at the top of `assets/css/site.css` |
 | Add a page | Copy `contact.html`, update title/description/canonical/OG/content, add to `data/site.js` `nav` and `sitemap.xml` |
 
-## Deploying to GitHub Pages
-
-1. Push the contents of `pulimoodu/` to the root of your GitHub repository (branch `main`, folder `/ (root)`). Make sure hidden files (`.nojekyll`, `CNAME`) are included.
-2. In GitHub repository **Settings → Pages**, enable Pages from `main` / `/ (root)` and confirm the custom domain `pulimood.in`.
-3. Configure DNS at your registrar (`A` records to GitHub Pages IPs and `CNAME` for `www` to `<username>.github.io` — verify against GitHub's current "Managing a custom domain" docs).
-4. Once DNS resolves, enable **Enforce HTTPS**.
-
 ## Notes
 
 - Malayalam text is rendered in self-hosted **Meera** (`assets/fonts/Meera-Regular.woff2`) with Malayalam system fallbacks; English text uses crisp system fonts via `unicode-range`.
-- All Malayalam copy is a **draft** until reviewed by a native speaker.
 - Light is the default theme; visitor choice is stored locally under `pra-theme`.
-- Keep original high-res photos/artwork outside the repo (in `pulimoodu-originals/`).
