@@ -277,7 +277,10 @@
         return;
       }
       el.innerHTML = '<ul class="list">' + list.slice(0, limit).map(function (n) {
-        return "<li><span><b>" + esc(n.title) + "</b>" + (n.text ? "<br><small>" + esc(n.text) + "</small>" : "") + "</span><small>" + esc(n.date) + "</small></li>";
+        var url = n.link ? safe(n.link) : "";
+        var linkHtml = url && url !== "#" ? ' <small>(<a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + esc(n.linkLabel || n.link) + "</a>)</small>" : "";
+        var bodyHtml = n.text ? "<br><small>" + esc(n.text).replace(/\n/g, "<br>") + "</small>" : "";
+        return "<li><span><b>" + esc(n.title) + "</b>" + linkHtml + bodyHtml + "</span><small>" + esc(n.date) + "</small></li>";
       }).join("") + "</ul>";
     },
     faq: function (el) {
