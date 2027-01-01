@@ -150,9 +150,55 @@ window.PRA_CONTENT = {
      Each item: { date, title, text } */
   notices: [],
 
-  /* Association office bearers (empty until approved by the association).
+  /* Association office bearers.
      Each item: { role, roleEn, name } */
-  officeBearers: [],
+  officeBearers: [
+    {
+      role: "പ്രസിഡന്റ്",
+      roleEn: "President",
+      name: "P. Sukumaran"
+    },
+    {
+      role: "വൈസ് പ്രസിഡന്റ്",
+      roleEn: "Vice President",
+      name: "Dr. T.Ganga Devi"
+    },
+    {
+      role: "വൈസ് പ്രസിഡന്റ്",
+      roleEn: "Vice President",
+      name: "G. Somasekharan Nair"
+    },
+    {
+      role: "വൈസ് പ്രസിഡന്റ്",
+      roleEn: "Vice President",
+      name: "S. Sarathchandran"
+    },
+    {
+      role: "സെക്രട്ടറി",
+      roleEn: "Secretary",
+      name: "Rajesh P."
+    },
+    {
+      role: "ജോയിന്റ് സെക്രട്ടറി",
+      roleEn: "Joint Secretary",
+      name: "Praveen S. Nair"
+    },
+    {
+      role: "ട്രഷറർ",
+      roleEn: "Treasurer",
+      name: "Krishnan Achari T."
+    },
+    {
+      role: "രക്ഷാധികാരി",
+      roleEn: "Patron",
+      name: "Dr. T.P. Sankarankutty Nair"
+    },
+    {
+      role: "രക്ഷാധികാരി",
+      roleEn: "Patron",
+      name: "B.Mukundan"
+    }
+  ],
 
   /* Frequently Asked Questions (Malayalam-first with concise English helper text) */
   faq: [
